@@ -611,7 +611,7 @@ s_e_x12_3_sj = Train(
         'flag': ['SE'],
         'role': ['regional_passenger'],
         'power': ['electric/ac/15kv'],
-        'operator': ['SE/sj_ab'],
+        'operator': ['SE/sj'],
         'manufacturer': ['SE/asea'],
     }),
 ).add_articulated_part(

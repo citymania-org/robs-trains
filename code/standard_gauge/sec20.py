@@ -41,7 +41,7 @@ se_e_C20_1 = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': [],
     }),
@@ -110,7 +110,7 @@ se_e_C20u_1 = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': [],
     }),

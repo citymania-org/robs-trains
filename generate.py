@@ -78,7 +78,7 @@ from code.standard_gauge.dkstog2 import d_e_stog2_1_dsb, d_e_stog2_2_dsb, d_e_st
 from code.standard_gauge.dkstog3 import d_e_stog3_1_dsb, d_e_stog3_2_dsb, d_e_stog3_3_dsb, d_e_stog3_4_dsb
 from code.standard_gauge.dkstog4 import d_e_stog4_1_dsb, d_e_stog4_2_dsb, d_e_stog4_3_dsb, d_e_stog4_4_dsb, d_e_stog4_5_dsb
 from code.standard_gauge.secx import s_e_C2_1_ss, s_e_C2_2_sl, s_e_C3_1_ss, s_e_C3_2_sl, s_e_C4_1_ss, s_e_C4_2_sl, s_e_C5_1_ss, s_e_9239_1_sl, s_e_C6_1_sl, s_e_C6_2_sl, s_e_C6_3_sl, s_e_C6_4_sl, s_e_C10_1_sl, s_e_C10_2_sl, s_e_C13_1_sl, s_e_C16_1_sl
-from code.standard_gauge.C30 import s_e_C30_1_sl
+from code.standard_gauge.seC30 import s_e_C30_1_sl
 from code.standard_gauge.dkcc import dk_p_cc_1, dk_p_cc_2, dk_p_cc_3, dk_p_cc_4, dk_p_cc_5, dk_p_cc_6
 from code.standard_gauge.dkcf import dk_p_cf_1, dk_p_cf_2, dk_p_cf_3
 from code.standard_gauge.dkbc import dk_p_bc_1, dk_p_bc_2, dk_p_bc_3
@@ -197,7 +197,8 @@ COUNTRIES = {
     'SK': ('Slovakia', purchase_icon('fsk.png')),
     'SU': ('Soviet Union', purchase_icon('fsu.png')),
     'YU': ('Yugoslavia', purchase_icon('fyu.png')),
-    'europe': ('Europe', purchase_icon('fyu.png')),
+    'east_germany': ('East Germany', purchase_icon('fdd.png')),
+    'europe': ('Europe', purchase_icon('feu.png')),
 }
 
 badges.set_badges_info('flag', 'Country', COUNTRIES)
@@ -233,11 +234,13 @@ OPERATORS = {
     'SE/paaga': ('Pågatågen', None),
     'SE/norrtaag': ('Norrtåg', None),
     'SE/maelartaag': ('Mälartåg', purchase_icon('lmaelartaag.png')),
+    'SE/tkab': ('Svenska Tågkompaniet/VY tåg',  None),
+    'SE/connex': ('Connex/Violia Transport',  None),
     'SE/upptaaget': ('Upptåget', None),
     'SE/x_taaget': ('X-tåget', None),
     'NO/nsb': ('Norske Statsbaner',  None),
+    'NO/vy': ('VY tog',  None),
     'SE/bj': ('Bergslagernas Järnvägar',  None),
-    'SE/sj_ab': ('SJ AB',  purchase_icon('lsj90s.png')),
     'SE/gc': ('Green Cargo',  purchase_icon('lgc.png')),
     'SE/taagab': ('Tågåkeriet i bergslagen',  purchase_icon('ltaagab.png')),
     'SE/sl': ('Storstockholms lokaltrafik',  purchase_icon('lsl.png')),
@@ -264,7 +267,7 @@ POWER_TYPES = {
     'electric/acdc/1500v_3kv_25kv': (None, purchase_icon('pelectric1500300025.png')),
     'electric/acdc/1500v_15kv_25kv': (None, purchase_icon('pelectric15001525.png')),
     'electric/acdc/1500v_3kv_15kv_25kv': (None, purchase_icon('pelectric150030001525.png')),
-    'third_rail': ('Third rail', purchase_icon('pelectric3.png')),
+    'electric/3rd': ('Third rail', purchase_icon('pelectric3.png')),
     'metro': ('Metro', purchase_icon('pelectric3.png')),
     'battery': ('battery', None),
 }

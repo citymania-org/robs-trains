@@ -44,7 +44,7 @@ s_e_C2_1_ss = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/ss'],
         'manufacturer': ['SE/asea', 'SE/asj'],
     }),
@@ -70,7 +70,7 @@ s_e_C2_2_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/ss'],
         'manufacturer': ['SE/asea', 'SE/asj'],
     }),
@@ -115,7 +115,7 @@ s_e_C3_1_ss = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/ss'],
         'manufacturer': ['SE/asea', 'SE/asj'],
     }),
@@ -141,7 +141,7 @@ s_e_C3_2_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/ss'],
         'manufacturer': ['SE/asea', 'SE/asj'],
     }),
@@ -187,7 +187,7 @@ s_e_C4_1_ss = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/ss'],
         'manufacturer': ['SE/asea', 'SE/asj'],
     }),
@@ -229,7 +229,7 @@ s_e_C4_2_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': ['SE/asea', 'SE/asj'],
     }),
@@ -290,7 +290,7 @@ s_e_C5_1_ss = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/ss'],
         'manufacturer': ['SE/haegglund'],
     }),
@@ -397,7 +397,7 @@ s_e_C6_1_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': ['SE/asea', 'SE/haegglund'],
     }),
@@ -437,7 +437,7 @@ s_e_C6_2_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': ['SE/asea', 'SE/haegglund'],
     }),
@@ -477,7 +477,7 @@ s_e_C6_3_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': ['SE/asea', 'SE/haegglund'],
     }),
@@ -518,7 +518,7 @@ s_e_C6_4_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': ['SE/asea', 'SE/haegglund'],
     }),
@@ -576,7 +576,7 @@ s_e_C13_1_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': ['SE/asea', 'SE/haegglund'],
     }),

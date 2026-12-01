@@ -43,7 +43,7 @@ s_e_C30_1_sl = Train(
     badges=badges.set_train_badges({
         'flag': ['SE'],
         'role': ['metro'],
-        'power': ['third_rail', 'metro'],
+        'power': ['metro'],
         'operator': ['SE/sl'],
         'manufacturer': ['SE/bombardier']
     }),

@@ -40,10 +40,10 @@ yu_d_661_1 = Train(
         'Trivia': 'Later classed as HŽ 2061',
     }),
     badges=badges.set_train_badges({
-        'flag': ['YU'],
+        'flag': ['YU', 'HR'],
         'role': ['freight', 'regional_passenger', 'express_passenger'],
         'power': ['diesel'],
-        'operator': ['YU/jzh'],
+        'operator': ['YU/jzh', 'HR/hzh'],
     }),
 )
 
@@ -62,10 +62,10 @@ yu_d_661_2 = Train(
     additional_text=grf.fake_vehicle_info({
     }),
     badges=badges.set_train_badges({
-        'flag': ['YU'],
+        'flag': ['YU', 'HR'],
         'role': ['freight'],
         'power': ['diesel'],
-        'operator': ['YU/jzh'],
+        'operator': ['YU/jzh', 'HR/hzh'],
     }),
 )
 

@@ -479,7 +479,7 @@ s_e_rc36_3_sj = Train(
         'flag': ['SE'],
         'role': ['express_passenger', 'regional_passenger', 'freight'],
         'power': ['electric/ac/15kv'],
-        'operator': ['SE/sj_ab'],
+        'operator': ['SE/sj'],
         'manufacturer': ['SE/asea'],
     }),
 )
@@ -506,7 +506,7 @@ s_e_rc36_4_sj = Train(
         'flag': ['SE'],
         'role': ['express_passenger', 'regional_passenger', 'freight'],
         'power': ['electric/ac/15kv'],
-        'operator': ['SE/sj'],
+        'operator': ['SE/sj', 'SE/tkab', 'SE/connex'],
         'manufacturer': ['SE/asea'],
     }),
 )
@@ -533,7 +533,7 @@ s_e_rc36_5_sj = Train(
         'flag': ['SE'],
         'role': ['express_passenger', 'regional_passenger', 'freight'],
         'power': ['electric/ac/15kv'],
-        'operator': ['SE/sj_ab'],
+        'operator': ['SE/sj'],
         'manufacturer': ['SE/asea'],
     }),
 )
@@ -560,7 +560,7 @@ s_e_rc36_6_sj = Train(
         'flag': ['SE'],
         'role': ['express_passenger', 'regional_passenger', 'freight'],
         'power': ['electric/ac/15kv'],
-        'operator': ['SE/sj_ab'],
+        'operator': ['SE/sj'],
         'manufacturer': ['SE/asea'],
     }),
 )
@@ -697,7 +697,7 @@ s_e_rc7_1_sj = Train(
         'flag': ['SE'],
         'role': ['express_passenger'],
         'power': ['electric/ac/15kv'],
-        'operator': ['SE/sj_ab'],
+        'operator': ['SE/sj'],
         'manufacturer': ['SE/asea'],
     }),
 )

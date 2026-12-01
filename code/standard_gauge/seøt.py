@@ -166,7 +166,7 @@ d_e_et_1_sj = Train(
         'flag': ['SE'],
         'role': ['regional_passenger'],
         'power': ['electric/ac/15kv_25kv', 'electric/ac/15kv', 'electric/ac/25kv'],
-        'operator': ['SE/sj_ab'],
+        'operator': ['SE/sj'],
         'manufacturer': ['SE/adtranz'],
     }),
 ).add_articulated_part(
@@ -226,7 +226,7 @@ d_e_et_2_sj = Train(
         'flag': ['SE'],
         'role': ['regional_passenger', 'express_passenger'],
         'power': ['electric/ac/15kv_25kv', 'electric/ac/15kv', 'electric/ac/25kv'],
-        'operator': ['SE/sj_ab'],
+        'operator': ['SE/sj'],
         'manufacturer': ['SE/adtranz'],
     }),
 ).add_articulated_part(
