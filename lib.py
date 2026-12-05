@@ -1567,11 +1567,15 @@ class PSDLivery:
     def get_r_sprites(self):
         return self.template(self._get_sprite_func(True))
     
-class SetPurchaseOrder(grf.SetPurchaseOrder): # we want to have the name of top level contain the lowest level one this is not suported by grf-py nativly.
+class SetPurchaseOrder(grf.SetPurchaseOrder): # we want to have the name of top level contain the lowest level one this is not supported by grf-py nativly.
+
+    def __init__(self, *order):
+        self.order = order
+        super().__init__(*order)
 
     def set_variant_callbacks(self, g):
         for _, (x, names) in self._variant_callbacks.items():
-            c = x.callbacks.name = grf.Switch(
+            x.callbacks.name = grf.Switch(
                 code='extra_callback_info1',
                 ranges = {
                     0x20 | (level << 8): g.strings.add(name + ' - {SILVER}' + x.name).get_global_id()

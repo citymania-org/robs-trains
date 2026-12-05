@@ -701,4 +701,5 @@ lib.make_purchase_sprites(
     # se ng wagons
 ).set_variant_callbacks(g)))
 
-grf.main(g, 'The_International_Train_Set.grf')
+if __name__ == '__main__':
+    grf.main(g, 'The_International_Train_Set.grf')
