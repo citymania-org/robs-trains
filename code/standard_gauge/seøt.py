@@ -39,7 +39,6 @@ d_e_et_1_dsb = Train(
     cargo_capacity=74,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 Øresundståg can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({
@@ -99,7 +98,6 @@ d_e_et_2_dsb = Train(
     cargo_capacity=74,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 Øresundståg can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({
@@ -159,7 +157,6 @@ d_e_et_1_sj = Train(
     cargo_capacity=74,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 Øresundståg can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({
@@ -219,7 +216,6 @@ d_e_et_2_sj = Train(
     cargo_capacity=74,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 Øresundståg can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({

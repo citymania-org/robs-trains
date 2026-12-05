@@ -37,7 +37,6 @@ ch_e_rabe5210_1 = Train(
     ),
     introduction_date=date(2004, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -101,7 +100,6 @@ ch_e_rabe5210_2 = Train(
     ),
     introduction_date=date(2017, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -184,7 +182,6 @@ ch_e_rabe5212_1 = Train(
     ),
     introduction_date=date(2006, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '15',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -267,7 +264,6 @@ ch_e_rabe5222_1 = Train(
     ),
     introduction_date=date(2011, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -331,7 +327,6 @@ ch_e_rabe5222_2 = Train(
     ),
     introduction_date=date(2017, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],

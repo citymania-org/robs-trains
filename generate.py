@@ -323,7 +323,7 @@ sw = grf.Switch('intro_date', ranges=[
 
 badges.set_badge_info('operator/SE/tgoj', 'Trafikaktiebolaget Grängesberg–Oxelösuns Järnvägar', None, sw)
 
-badges.find_missing()
+#badges.find_missing()
 
 g.add(badges)
 

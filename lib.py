@@ -405,7 +405,7 @@ class NewGRF(grf.NewGRF):
         return super().generate_sprites() + res
 
 class Train(grf.Train):
-    def __init__(self, *, liveries, purchase_sprite_towed_id=None, visual_effect=None, mid_stats=None, end_stats=None, track_type=None, **kw):
+    def __init__(self, *, liveries, purchase_sprite_towed_id=None, visual_effect=None, mid_stats=None, end_stats=None, track_type=None, loading_speed=None, **kw):
         liveries = _make_liveries(liveries)
         if visual_effect != None:
             if visual_effect[1] >= 24:
@@ -416,10 +416,6 @@ class Train(grf.Train):
         self.end_stats = end_stats
         if kw['length'] <= 8 and (mid_stats or end_stats) != None:
             raise Exception('length must (currently) be more than 8 for multi-capacity trains')
-
-        if kw.get('intermediate_graphics_chain') is not None:
-            del kw['intermediate_graphics_chain']
-            print(kw['name'])
 
         if track_type is not None:
             if isinstance(track_type, (tuple, list)):
@@ -436,6 +432,13 @@ class Train(grf.Train):
             default_cargo_type=grf.DEFAULT_CARGO_FIRST_REFITTABLE,
             **kw
         )
+
+        if self.additional_text.find('Loading speed') != -1:
+            print(self.id)
+
+        if loading_speed is not None:
+            self._props['loading_speed'] = loading_speed
+            self.additional_text = grf.fake_vehicle_info({'Loading speed': str(loading_speed)}) + ('{}' + self.additional_text if self.additional_text != '' or None else '')
         self.purchase_sprite_towed_id = purchase_sprite_towed_id
         
         # Add visual effect to this part if it is specified in the front. We add it to the other parts further down

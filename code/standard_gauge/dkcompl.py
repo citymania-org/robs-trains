@@ -36,7 +36,6 @@ dk_p_compl_1 = Train(
     weight=27,
     introduction_date=date(1892, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Trivia': 'Later classed as DSB AA I',
     }),
     badges=badges.set_train_badges({
@@ -64,7 +63,6 @@ dk_p_compl_2 = Train(
     weight=25,
     introduction_date=date(1894, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -91,7 +89,6 @@ dk_p_compl_3 = Train(
     weight=21,
     introduction_date=date(1891, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Trivia': 'Later classed as DSB BA',
     }),
     badges=badges.set_train_badges({
@@ -119,7 +116,6 @@ dk_p_compl_4 = Train(
     weight=25,
     introduction_date=date(1897, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -146,7 +142,6 @@ dk_p_compl_5 = Train(
     weight=25,
     introduction_date=date(1894, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],

@@ -33,7 +33,6 @@ dk_d_lm21_1 = Train(
     loading_speed=30,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '30',
         'Trivia': 'Used on Nærumbanen',
     }),
     badges=badges.set_train_badges({
@@ -100,7 +99,6 @@ dk_d_lm21_2 = Train(
     loading_speed=30,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '30',
         'Trivia': 'Used on Nærumbanen',
     }),
     badges=badges.set_train_badges({

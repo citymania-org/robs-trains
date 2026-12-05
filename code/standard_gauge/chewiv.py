@@ -36,7 +36,6 @@ ch_p_ewiv_1 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -62,7 +61,6 @@ ch_p_ewiv_20 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later obtained by SBB in 2004',
     }),
     badges=badges.set_train_badges({
@@ -89,7 +87,6 @@ ch_p_ewiv_21 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -115,7 +112,6 @@ ch_p_ewiv_24 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -141,7 +137,6 @@ ch_p_ewiv_2 = Train(
     max_speed=Train.kmhish(200),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -167,7 +162,6 @@ ch_p_ewiv_3 = Train(
     max_speed=Train.kmhish(200),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -193,7 +187,6 @@ ch_p_ewiv_4 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -219,7 +212,6 @@ ch_p_ewiv_22 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later obtained by SBB in 2004',
     }),
     badges=badges.set_train_badges({
@@ -246,7 +238,6 @@ ch_p_ewiv_23 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -272,7 +263,6 @@ ch_p_ewiv_25 = Train(
     max_speed=Train.kmhish(160),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -298,7 +288,6 @@ ch_p_ewiv_5 = Train(
     max_speed=Train.kmhish(200),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -324,7 +313,6 @@ ch_p_ewiv_6 = Train(
     max_speed=Train.kmhish(200),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -649,7 +637,6 @@ ch_p_ewiv_7 = Train(
     max_speed=Train.kmhish(200),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -679,7 +666,6 @@ ch_p_ewiv_8 = Train(
     max_speed=Train.kmhish(200),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -709,7 +695,6 @@ ch_p_ewiv_9 = Train(
     max_speed=Train.kmhish(200),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],

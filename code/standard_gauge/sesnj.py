@@ -74,7 +74,6 @@ se_d_SNJ3_1 = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],
@@ -131,7 +130,6 @@ se_d_LyJ10_1 = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],
@@ -184,7 +182,6 @@ se_d_MCo_2 = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],
@@ -277,7 +274,6 @@ se_d_MCo_3 = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],
@@ -330,7 +326,6 @@ se_d_XCo_1 = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],
@@ -381,7 +376,6 @@ se_d_Xod6_1 = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],

@@ -33,7 +33,6 @@ d_e_stog3_1_dsb = Train(
     loading_speed=30,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Formation': 'FC-MC-MC-FC',
     }),
     badges=badges.set_train_badges({
@@ -113,7 +112,6 @@ d_e_stog3_2_dsb = Train(
     loading_speed=30,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Formation': 'FC-MC-MC-FC',
     }),
     badges=badges.set_train_badges({
@@ -193,7 +191,6 @@ d_e_stog3_3_dsb = Train(
     loading_speed=30,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '30',
         'Formation': 'FC-MC-MC-FC',
     }),
     badges=badges.set_train_badges({
@@ -273,7 +270,6 @@ d_e_stog3_4_dsb = Train(
     loading_speed=30,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '30',
         'Formation': 'FC-MC-MC-FC',
     }),
     badges=badges.set_train_badges({

@@ -36,7 +36,6 @@ dk_p_ff_1 = Train(
     cargo_capacity=78,
     weight=34,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -63,7 +62,6 @@ dk_p_ff_2 = Train(
     cargo_capacity=78,
     weight=34,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -90,7 +88,6 @@ dk_p_ff_3 = Train(
     cargo_capacity=78,
     weight=34,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -117,7 +114,6 @@ dk_p_ff_4 = Train(
     cargo_capacity=78,
     weight=34,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -144,7 +140,6 @@ dk_p_ff_5 = Train(
     cargo_capacity=78,
     weight=33,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -172,7 +167,6 @@ dk_p_ff_6 = Train(
     cargo_capacity=78,
     weight=33,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],

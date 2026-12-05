@@ -36,7 +36,6 @@ dk_p_cc_1 = Train(
     weight=18,
     introduction_date=date(1916, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CU I/II',
     }),
     badges=badges.set_train_badges({
@@ -63,7 +62,6 @@ dk_p_cc_2 = Train(
     weight=18,
     introduction_date=date(1917, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CU I/II',
     }),
     badges=badges.set_train_badges({
@@ -90,7 +88,6 @@ dk_p_cc_3 = Train(
     weight=18,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Vehicles in this class could also appear like the previous 2 in this list',
     }),
     badges=badges.set_train_badges({
@@ -117,7 +114,6 @@ dk_p_cc_4 = Train(
     weight=28,
     introduction_date=date(1916, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CUK',
     }),
     badges=badges.set_train_badges({
@@ -144,7 +140,6 @@ dk_p_cc_5 = Train(
     weight=28,
     introduction_date=date(1919, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CUK',
     }),
     badges=badges.set_train_badges({
@@ -171,7 +166,6 @@ dk_p_cc_6 = Train(
     weight=28,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Vehicles in this class could also appear like the previous 2 in this list, later classed as CU III',
     }),
     badges=badges.set_train_badges({

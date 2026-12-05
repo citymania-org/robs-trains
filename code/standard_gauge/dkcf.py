@@ -36,7 +36,6 @@ dk_p_cf_1 = Train(
     weight=14,
     introduction_date=date(1912, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CX',
     }),
     badges=badges.set_train_badges({
@@ -63,7 +62,6 @@ dk_p_cf_2 = Train(
     weight=17,
     introduction_date=date(1923, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CFM then CXM',
     }),
     badges=badges.set_train_badges({
@@ -90,7 +88,6 @@ dk_p_cf_3 = Train(
     weight=16,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Vehicles in this class could also appear like the CF II',
     }),
     badges=badges.set_train_badges({

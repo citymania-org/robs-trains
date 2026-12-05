@@ -34,7 +34,6 @@ se_d_MCo_1 = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],

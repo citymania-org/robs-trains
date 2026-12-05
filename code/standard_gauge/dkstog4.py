@@ -32,7 +32,6 @@ d_e_stog4_5_dsb = Train(
     loading_speed=40,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '40',
         'Formation': 'SA',
     }),
     badges=badges.set_train_badges({
@@ -163,7 +162,6 @@ d_e_stog4_1_dsb = Train(
     loading_speed=40,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '40',
         'Formation': 'SA',
     }),
     badges=badges.set_train_badges({
@@ -294,7 +292,6 @@ d_e_stog4_2_dsb = Train(
     loading_speed=40,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '40',
         'Formation': 'SA',
     }),
     badges=badges.set_train_badges({
@@ -425,7 +422,6 @@ d_e_stog4_3_dsb = Train(
     loading_speed=40,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '40',
         'Formation': 'SE',
     }),
     badges=badges.set_train_badges({
@@ -504,7 +500,6 @@ d_e_stog4_4_dsb = Train(
     loading_speed=40,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '40',
         'Formation': 'SE',
     }),
     badges=badges.set_train_badges({

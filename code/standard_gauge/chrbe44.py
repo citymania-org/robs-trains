@@ -36,7 +36,6 @@ ch_e_cfe44_1 = Train(
     ),
     introduction_date=date(1952, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as BFe 4/4, BDe 4/4 & BDe 570',
     }),
     mid_stats={
@@ -91,7 +90,6 @@ ch_e_rbe44_1 = Train(
     ),
     introduction_date=date(1959, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as RBe 540',
     }),
     badges=badges.set_train_badges({
@@ -116,7 +114,6 @@ ch_e_rbe44_2 = Train(
     ),
     introduction_date=date(1984, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as RBe 540',
     }),
     badges=badges.set_train_badges({
@@ -141,7 +138,6 @@ ch_e_rbe44_3 = Train(
     ),
     introduction_date=date(1984, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as RBe 540',
     }),
     badges=badges.set_train_badges({
@@ -186,7 +182,6 @@ ch_e_rabde1212_1 = Train(
     ),
     introduction_date=date(1965, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Info': 'Up to 4 RABDe 12/12 or RABDe 8/16 can be coupled together into a train set',
         'Trivia': 'Later classed as RABDe 510',
     }),
@@ -250,7 +245,6 @@ ch_e_rabde1212_2 = Train(
     ),
     introduction_date=date(1984, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Info': 'Up to 4 RABDe 12/12 or RABDe 8/16 can be coupled together into a train set',
         'Trivia': 'Later classed as RABDe 510',
     }),
@@ -333,7 +327,6 @@ ch_e_rabde816_1 = Train(
     ),
     introduction_date=date(1976, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Info': 'Up to 4 RABDe 12/12 or RABDe 8/16 can be coupled together into a train set',
         'Trivia': 'Later classed as RABDe 511',
     }),
@@ -410,7 +403,6 @@ ch_e_rabde816_2 = Train(
     ),
     introduction_date=date(1984, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Info': 'Up to 4 RABDe 12/12 or RABDe 8/16 can be coupled together into a train set',
         'Trivia': 'Later classed as RABDe 511',
     }),

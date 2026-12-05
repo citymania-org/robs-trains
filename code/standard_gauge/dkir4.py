@@ -35,7 +35,6 @@ d_e_er_1_dsb = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 IC3 or IR4 can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({
@@ -121,7 +120,6 @@ d_e_er_2_dsb = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 IC3 or IR4 can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({
@@ -207,7 +205,6 @@ d_e_er_3_dsb = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 IC3 or IR4 can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({
@@ -293,7 +290,6 @@ d_e_er_4_dsb = Train(
     loading_speed=10,
     refittable_cargo_classes=grf.CargoClass.PASSENGERS,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Info': 'Up to 5 IC3 or IR4 can be coupled together into a train set',
     }),
     badges=badges.set_train_badges({

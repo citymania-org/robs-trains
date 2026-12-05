@@ -36,7 +36,6 @@ dk_p_skovvogn_1 = Train(
     cargo_capacity=40,
     weight=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -62,7 +61,6 @@ dk_p_skovvogn_2 = Train(
     cargo_capacity=40,
     weight=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -88,7 +86,6 @@ dk_p_skovvogn_3 = Train(
     cargo_capacity=50,
     weight=9,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -114,7 +111,6 @@ dk_p_skovvogn_4 = Train(
     cargo_capacity=50,
     weight=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],

@@ -37,7 +37,6 @@ dk_d_lint41_1 = Train(
     max_speed=Train.kmhish(120),
     introduction_date=date(2003, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'All passed to GCR',
     }),
     badges=badges.set_train_badges({
@@ -77,7 +76,6 @@ dk_d_lint41_2 = Train(
     max_speed=Train.kmhish(120),
     introduction_date=date(2006, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'All passed to LT',
     }),
     badges=badges.set_train_badges({
@@ -117,7 +115,6 @@ dk_d_lint41_3 = Train(
     max_speed=Train.kmhish(120),
     introduction_date=date(2007, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'All passed to RTOG and then LT',
     }),
     badges=badges.set_train_badges({
@@ -157,7 +154,6 @@ dk_d_lint41_4 = Train(
     max_speed=Train.kmhish(140),
     introduction_date=date(2016, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -196,7 +192,6 @@ dk_d_lint41_5 = Train(
     max_speed=Train.kmhish(140),
     introduction_date=date(2021, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -235,7 +230,6 @@ dk_d_lint41_6 = Train(
     max_speed=Train.kmhish(120),
     introduction_date=date(2024, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],

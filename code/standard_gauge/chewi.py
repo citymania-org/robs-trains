@@ -36,7 +36,6 @@ ch_p_ewi_1 = Train(
     introduction_date=date(1956, 1, 1),
     cargo_capacity=48,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -61,7 +60,6 @@ ch_p_ewi_2 = Train(
     introduction_date=date(1984, 1, 1),
     cargo_capacity=48,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -86,7 +84,6 @@ ch_p_ewi_3 = Train(
     introduction_date=date(1985, 1, 1),
     cargo_capacity=48,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -111,7 +108,6 @@ ch_p_ewi_4 = Train(
     introduction_date=date(1996, 1, 1),
     cargo_capacity=48,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -136,7 +132,6 @@ ch_p_ewi_5 = Train(
     introduction_date=date(1965, 1, 1),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -161,7 +156,6 @@ ch_p_ewi_6 = Train(
     introduction_date=date(1984, 1, 1),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -186,7 +180,6 @@ ch_p_ewi_7 = Train(
     introduction_date=date(1984, 1, 1),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -211,7 +204,6 @@ ch_p_ewi_8 = Train(
     introduction_date=date(1956, 1, 1),
     cargo_capacity=80,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -236,7 +228,6 @@ ch_p_ewi_9 = Train(
     introduction_date=date(1984, 1, 1),
     cargo_capacity=80,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -261,7 +252,6 @@ ch_p_ewi_10 = Train(
     introduction_date=date(1985, 1, 1),
     cargo_capacity=80,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -286,7 +276,6 @@ ch_p_ewi_11 = Train(
     introduction_date=date(1996, 1, 1),
     cargo_capacity=80,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -330,7 +319,6 @@ ch_p_ewi_26 = Train(
     cargo_capacity=1,
     callbacks={'properties': {'cargo_capacity': 0},},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -357,7 +345,6 @@ ch_p_ewi_27 = Train(
     cargo_capacity=1,
     callbacks={'properties': {'cargo_capacity': 0},},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -384,7 +371,6 @@ ch_p_ewi_28 = Train(
     cargo_capacity=1,
     callbacks={'properties': {'cargo_capacity': 0},},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -411,7 +397,6 @@ ch_p_ewi_29 = Train(
     cargo_capacity=1,
     callbacks={'properties': {'cargo_capacity': 0},},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -438,7 +423,6 @@ ch_p_ewi_30 = Train(
     cargo_capacity=1,
     callbacks={'properties': {'cargo_capacity': 0},},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -465,7 +449,6 @@ ch_p_ewi_31 = Train(
     cargo_capacity=1,
     callbacks={'properties': {'cargo_capacity': 0},},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -514,7 +497,6 @@ ch_p_ewi_22 = Train(
     ),
     introduction_date=date(1965, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -539,7 +521,6 @@ ch_p_ewi_23 = Train(
     ),
     introduction_date=date(1981, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -564,7 +545,6 @@ ch_p_ewi_24 = Train(
     ),
     introduction_date=date(1981, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -589,7 +569,6 @@ ch_p_ewi_25 = Train(
     ),
     introduction_date=date(1996, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -634,7 +613,6 @@ ch_p_ewi_12 = Train(
     refittable_cargo_classes=(grf.CargoClass.PASSENGERS),
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -663,7 +641,6 @@ ch_p_ewi_13 = Train(
     refittable_cargo_classes=(grf.CargoClass.PASSENGERS),
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -697,7 +674,6 @@ ch_p_ewi_14 = Train(
             'cargo_capacity': Train.Luggage.sw_capacity_calculaiton_lug(4, g),
     },},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -731,7 +707,6 @@ ch_p_ewi_15 = Train(
             'cargo_capacity': Train.Luggage.sw_capacity_calculaiton_lug(4, g),
     },},
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -760,7 +735,6 @@ ch_p_ewi_16 = Train(
     refittable_cargo_classes=(grf.CargoClass.PASSENGERS),
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     mid_stats={
         'cargo_capacity': 2,
@@ -800,7 +774,6 @@ ch_p_ewi_17 = Train(
     refittable_cargo_classes=(grf.CargoClass.PASSENGERS),
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     mid_stats={
         'cargo_capacity': 2,
@@ -845,7 +818,6 @@ ch_p_ewi_18 = Train(
         'cargo_capacity': Train.Luggage.sw_capacity_calculaiton_lug(4, g),
     },
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -879,7 +851,6 @@ ch_p_ewi_19 = Train(
         'cargo_capacity': Train.Luggage.sw_capacity_calculaiton_lug(4, g),
     },
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['CH'],
@@ -908,7 +879,6 @@ ch_p_ewi_20 = Train(
     refittable_cargo_classes=(grf.CargoClass.PASSENGERS),
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     mid_stats={
         'cargo_capacity': 2,
@@ -948,7 +918,6 @@ ch_p_ewi_21 = Train(
     refittable_cargo_classes=(grf.CargoClass.PASSENGERS),
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     mid_stats={
         'cargo_capacity': 2,

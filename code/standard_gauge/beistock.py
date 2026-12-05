@@ -36,7 +36,6 @@ be_p_i6_1 = Train(
     introduction_date=date(1977, 1, 1),
     cargo_capacity=54,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -61,7 +60,6 @@ be_p_i6_2 = Train(
     introduction_date=date(1991, 1, 1),
     cargo_capacity=54,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -86,7 +84,6 @@ be_p_i6_3 = Train(
     introduction_date=date(1999, 1, 1),
     cargo_capacity=54,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -111,7 +108,6 @@ be_p_i6_4 = Train(
     introduction_date=date(2017, 1, 1),
     cargo_capacity=54,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -136,7 +132,6 @@ be_p_i6_5 = Train(
     introduction_date=date(1977, 1, 1),
     cargo_capacity=66,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -161,7 +156,6 @@ be_p_i6_6 = Train(
     introduction_date=date(1991, 1, 1),
     cargo_capacity=66,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -186,7 +180,6 @@ be_p_i6_7 = Train(
     introduction_date=date(1999, 1, 1),
     cargo_capacity=66,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -211,7 +204,6 @@ be_p_i6_8 = Train(
     introduction_date=date(2017, 1, 1),
     cargo_capacity=66,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -254,7 +246,6 @@ be_p_i10_1 = Train(
     introduction_date=date(1987, 1, 1),
     cargo_capacity=66,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -279,7 +270,6 @@ be_p_i10_2 = Train(
     introduction_date=date(1999, 1, 1),
     cargo_capacity=66,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -304,7 +294,6 @@ be_p_i10_3 = Train(
     introduction_date=date(1987, 1, 1),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -329,7 +318,6 @@ be_p_i10_4 = Train(
     introduction_date=date(1991, 1, 1),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -354,7 +342,6 @@ be_p_i10_5 = Train(
     introduction_date=date(1999, 1, 1),
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -397,7 +384,6 @@ be_p_i11_1 = Train(
     introduction_date=date(1995, 1, 1),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -422,7 +408,6 @@ be_p_i11_2 = Train(
     introduction_date=date(2024, 1, 1),
     cargo_capacity=60,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -447,7 +432,6 @@ be_p_i11_3 = Train(
     introduction_date=date(1995, 1, 1),
     cargo_capacity=80,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -472,7 +456,6 @@ be_p_i11_4 = Train(
     introduction_date=date(2024, 1, 1),
     cargo_capacity=80,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],
@@ -516,7 +499,6 @@ be_p_i11_5 = Train(
     introduction_date=date(1995, 1, 1),
     cargo_capacity=58,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['BE'],

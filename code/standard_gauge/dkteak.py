@@ -36,7 +36,6 @@ dk_p_teak_1 = Train(
     weight=39,
     introduction_date=date(1903, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -63,7 +62,6 @@ dk_p_teak_2 = Train(
     weight=31,
     introduction_date=date(1908, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -90,7 +88,6 @@ dk_p_teak_3 = Train(
     weight=35,
     introduction_date=date(1922, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -117,7 +114,6 @@ dk_p_teak_4 = Train(
     weight=35,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -144,7 +140,6 @@ dk_p_teak_5 = Train(
     weight=39,
     introduction_date=date(1939, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -171,7 +166,6 @@ dk_p_teak_6 = Train(
     weight=39,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -198,7 +192,6 @@ dk_p_teak_7 = Train(
     weight=28,
     introduction_date=date(1902, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -225,7 +218,6 @@ dk_p_teak_8 = Train(
     weight=30,
     introduction_date=date(1910, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -252,7 +244,6 @@ dk_p_teak_9 = Train(
     weight=38,
     introduction_date=date(1910, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -279,7 +270,6 @@ dk_p_teak_10 = Train(
     weight=29,
     introduction_date=date(1896, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -306,7 +296,6 @@ dk_p_teak_11 = Train(
     weight=35,
     introduction_date=date(1909, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -333,7 +322,6 @@ dk_p_teak_12 = Train(
     weight=34,
     introduction_date=date(1914, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -360,7 +348,6 @@ dk_p_teak_13 = Train(
     weight=34,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -387,7 +374,6 @@ dk_p_teak_14 = Train(
     weight=30,
     introduction_date=date(1936, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -414,7 +400,6 @@ dk_p_teak_15 = Train(
     weight=30,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -441,7 +426,6 @@ dk_p_teak_16 = Train(
     weight=33,
     introduction_date=date(1937, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -468,7 +452,6 @@ dk_p_teak_17 = Train(
     weight=33,
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],

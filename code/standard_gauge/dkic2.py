@@ -36,7 +36,6 @@ d_d_ic2_1_dsb = Train(
     introduction_date=date(1997, 1, 1),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'All thirteen locomotives obtained by RTOG in 2009',
     }),
     badges=badges.set_train_badges({
@@ -75,7 +74,6 @@ d_d_ic2_2_dsb = Train( # AC units on roof
     introduction_date=date(2013, 1, 1),
     cargo_capacity=62,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'All thirteen locomotives obtained by LT in 2015',
     }),
     badges=badges.set_train_badges({

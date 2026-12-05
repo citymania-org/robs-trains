@@ -36,7 +36,6 @@ d_p_b_1_dsb = Train(
     cargo_capacity=80,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -63,7 +62,6 @@ d_p_b_i_1_dsb = Train(
     cargo_capacity=80,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -90,7 +88,6 @@ d_p_bk_i_1_dsb = Train(
     cargo_capacity=64,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -118,7 +115,6 @@ d_p_bk_i_2_dsb = Train(
     cargo_capacity=48,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -146,7 +142,6 @@ d_p_ab_1_dsb = Train(
     cargo_capacity=64,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -173,7 +168,6 @@ d_p_ab_2_dsb = Train(
     cargo_capacity=64,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -200,7 +194,6 @@ d_p_ab_3_dsb = Train(
     cargo_capacity=54,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -227,7 +220,6 @@ d_p_a_1_dsb = Train(
     cargo_capacity=48,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -254,7 +246,6 @@ d_p_a_2_dsb = Train(
     cargo_capacity=48,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -281,7 +272,6 @@ d_p_a_3_dsb = Train(
     cargo_capacity=48,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -308,7 +298,6 @@ d_p_bd_1_dsb = Train(
     cargo_capacity=48,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -347,7 +336,6 @@ d_p_bd_2_dsb = Train(
     cargo_capacity=48,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -386,7 +374,6 @@ d_p_bd_3_dsb = Train(
     cargo_capacity=18,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -425,7 +412,6 @@ d_p_bn_1_dsb = Train(
     cargo_capacity=80,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Trivia': 'Bn & variants used on Sjælland until early 2010s by then many were scrapped or sold',
     }),
     badges=badges.set_train_badges({
@@ -453,7 +439,6 @@ d_p_bn_2_dsb = Train(
     cargo_capacity=80,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Trivia': 'Used in Stockholm when SL lacked rolling stock - 1 or 2 of these can also be sandwiched between 2 MO railbusses',
     }),
     badges=badges.set_train_badges({
@@ -481,7 +466,6 @@ d_p_bn_3_dsb = Train(
     cargo_capacity=80,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -508,7 +492,6 @@ d_p_bn_4_dsb = Train(
     cargo_capacity=48,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Info': 'With bike storage',
     }),
     badges=badges.set_train_badges({
@@ -536,7 +519,6 @@ d_p_bn_5_dsb = Train(
     cargo_capacity=48,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Info': '''Children's carriage''',
         'Trivia': 'Features a ball pit, DSB staff act as child carers',
     }),
@@ -565,7 +547,6 @@ d_p_bn_6_dsb = Train(
     cargo_capacity=80,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Trivia': 'Four carriages bought from DSB in 1992 and 1993',
     }),
     badges=badges.set_train_badges({
@@ -593,7 +574,6 @@ d_p_an_1_dsb = Train(
     cargo_capacity=64,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -620,7 +600,6 @@ d_p_an_2_dsb = Train(
     cargo_capacity=64,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -647,7 +626,6 @@ d_p_an_3_dsb = Train(
     cargo_capacity=48,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
         'Info': 'With bike storage',
     }),
     badges=badges.set_train_badges({
@@ -675,7 +653,6 @@ fr_p_a_1_sncf = Train(
     cargo_capacity=54,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -702,7 +679,6 @@ fr_p_a_2_sncf = Train(
     cargo_capacity=54,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -729,7 +705,6 @@ fr_p_a_3_sncf = Train(
     cargo_capacity=54,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -756,7 +731,6 @@ fr_p_ab_1_sncf = Train(
     cargo_capacity=64,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -783,7 +757,6 @@ fr_p_ab_2_sncf = Train(
     cargo_capacity=64,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -810,7 +783,6 @@ fr_p_ab_3_sncf = Train(
     cargo_capacity=64,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -837,7 +809,6 @@ fr_p_b_1_sncf = Train(
     cargo_capacity=80,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -864,7 +835,6 @@ fr_p_b_2_sncf = Train(
     cargo_capacity=80,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -891,7 +861,6 @@ fr_p_b_3_sncf = Train(
     cargo_capacity=80,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -918,7 +887,6 @@ fr_p_ad_1_sncf = Train(
     cargo_capacity=42,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -957,7 +925,6 @@ fr_p_ad_2_sncf = Train(
     cargo_capacity=42,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -996,7 +963,6 @@ fr_p_ad_3_sncf = Train(
     cargo_capacity=56,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -1035,7 +1001,6 @@ fr_p_bd_1_sncf = Train(
     cargo_capacity=40,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -1074,7 +1039,6 @@ fr_p_bd_2_sncf = Train(
     cargo_capacity=40,
     loading_speed=10,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
     }),
     badges=badges.set_train_badges({
         'flag': ['FR'],
@@ -1130,7 +1094,6 @@ d_p_bns_1_dsb = Train(
     cargo_capacity=72,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -1158,7 +1121,6 @@ d_p_bns_2_dsb = Train(
     cargo_capacity=40,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -1186,7 +1148,6 @@ d_p_bns_3_dsb = Train(
     cargo_capacity=41,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -1214,7 +1175,6 @@ d_p_bns_4_dsb = Train(
     cargo_capacity=40,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -1242,7 +1202,6 @@ d_p_bns_5_dsb = Train(
     cargo_capacity=41,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -1270,7 +1229,6 @@ d_p_bns_6_dsb = Train(
     cargo_capacity=72,
     loading_speed=20,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '20',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],

@@ -36,7 +36,6 @@ dk_p_bc_1 = Train(
     ),
     introduction_date=date(1915, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CQ I then CY',
     }),
     badges=badges.set_train_badges({
@@ -61,7 +60,6 @@ dk_p_bc_2 = Train(
     ),
     introduction_date=date(1923, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Later classed as CQ II then CY',
     }),
     badges=badges.set_train_badges({
@@ -86,7 +84,6 @@ dk_p_bc_3 = Train(
     ),
     introduction_date=date(1951, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '10',
         'Trivia': 'Vehicles in this class could also appear like the previous 2 in this list',
     }),
     badges=badges.set_train_badges({

@@ -36,7 +36,6 @@ dk_p_701_1 = Train(
     ),
     introduction_date=date(1868, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '7',
         'Trivia': 'Later classed as Db, 1 built, nicknamed "Bismarck"',
     }),
     badges=badges.set_train_badges({
@@ -61,7 +60,6 @@ dk_p_701_2 = Train(
     ),
     introduction_date=date(1893, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '7',
         'Trivia': 'Lost in the crash at Gentofte in 1897',
     }),
     badges=badges.set_train_badges({
@@ -105,7 +103,6 @@ dk_p_701_3 = Train(
     weight=13,
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '7',
         'Trivia': 'Later classed as Da I',
     }),
     badges=badges.set_train_badges({
@@ -132,7 +129,6 @@ dk_p_701_4 = Train(
     weight=13,
     cargo_capacity=86,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '7',
         'Trivia': 'Later classed as CO I',
     }),
     badges=badges.set_train_badges({
@@ -159,7 +155,6 @@ dk_p_701_5 = Train(
     weight=11,
     cargo_capacity=94,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '7',
     }),
     badges=badges.set_train_badges({
         'flag': ['DK'],
@@ -185,7 +180,6 @@ dk_p_701_6 = Train(
     weight=12,
     cargo_capacity=94,
     additional_text=grf.fake_vehicle_info({
-        'Loading speed': '7',
         'Trivia': 'Later classed as CO II',
     }),
     badges=badges.set_train_badges({
