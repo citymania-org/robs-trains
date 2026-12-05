@@ -37,7 +37,6 @@ se_s_e10_1 = Train(
     max_speed=Train.kmhish(70),
     introduction_date=date(1947, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Use': 'Freight',
     }),
     badges=badges.set_train_badges({
         'flag': ['SE'],

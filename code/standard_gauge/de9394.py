@@ -36,7 +36,6 @@ de_e_dre93_1_dr = Train(
     ),
     introduction_date=date(1933, 1, 1),
     additional_text=grf.fake_vehicle_info({
-        'Use': 'Freight',
         'Trivia': 'Later classed as DB 193',
     }),
     badges=badges.set_train_badges({
